@@ -37,7 +37,7 @@ Mean of the location averages, by city:
 ## Repository contents
 - `Comparative_BC_Analysis_LHR_KHI.pdf`: comparative report
 - `BC_LHR.pdf`, `KARACHI.pdf`: MATLAB code with outputs and plots for each city
-- `KARACHI.m`, `BC_LHR.m`: MATLAB scripts for each city (`BC_LHR.m` was reconstructed from the published code in `BC_LHR.pdf`, as the original file was not available)
+- `KARACHI.m`, `BC_LHR.m`: MATLAB scripts for each city (`BC_LHR.m` was reconstructed from the published code in `BC LHR.pdf`, as the original file was not available)
 
 ## Author
 Aqsa Jawed, Computational Mathematics graduate, University of Karachi
